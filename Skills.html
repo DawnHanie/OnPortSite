@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Skills</title>
+
+<style>
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url('https://i.pinimg.com/736x/5c/e3/02/5ce302308f641a47bd1ebda2b59cd9d1.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    color: #9b9b9b;
+    margin: 0;
+    padding: 0;
+}
+
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 15px 20px;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+header .back-button {
+    position: absolute;
+    left: 20px;
+}
+
+header .back-button img {
+    width: 42px;  
+    cursor: pointer;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8rem; 
+    text-align: center;
+}
+
+
+.skills {
+    margin: 8% 6% 5% 6%;
+}
+
+.skills p {
+    font-size: 1.2rem;  
+    margin-bottom: 2rem;
+}
+
+.skill {
+    margin-bottom: 1.5rem;
+}
+
+.skill h3 {
+    font-size: 1.4rem;  
+    margin-bottom: 0.3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.progress-bar {
+    width: 100%;
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 20px;
+    overflow: hidden;
+    height: 20px; 
+}
+
+.progress {
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #3b3b3b, #979797);
+    width: 0;
+    animation: fill 2s forwards;
+}
+
+.progress.html { 
+    --width: 75%;
+ }
+.progress.css { 
+    --width: 90%; 
+}
+.progress.js { 
+    --width: 13%; 
+}
+.progress.php { 
+    --width: 10%; 
+}
+.progress.java { 
+    --width: 55%; 
+}
+.progress.sql { 
+    --width: 15%; 
+}
+
+@keyframes fill {
+    from { 
+        width: 0; 
+    }
+    to { 
+        width: var(--width); 
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .skills {
+        margin-top: 80px;
+    }
+    .progress-bar {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .skills {
+        margin-top: 80px;
+    }
+    header h1 {
+        font-size: 1.4rem;
+    }
+    .progress-bar {
+        width: 100%;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="back-button">
+        <img src="https://www.svgrepo.com/show/18507/back-button.svg" alt="Back">
+    </a>
+    <h1>My Skills</h1>
+</header>
+
+<section class="skills">
+    <p>Here’s a summary of my abilities and proficiency levels.</p>
+
+    <div class="skill">
+        <h3>HTML</h3>
+        <div class="progress-bar">
+            <div class="progress html"></div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <h3>CSS</h3>
+        <div class="progress-bar">
+            <div class="progress css"></div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <h3>JavaScript</h3>
+        <div class="progress-bar">
+            <div class="progress js"></div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <h3>PHP</h3>
+        <div class="progress-bar">
+            <div class="progress php"></div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <h3>Java</h3>
+        <div class="progress-bar">
+            <div class="progress java"></div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <h3>SQL</h3>
+        <div class="progress-bar">
+            <div class="progress sql"></div>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
